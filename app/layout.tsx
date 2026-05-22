@@ -1,27 +1,9 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Prism Interiors | Interior Designer Mumbai | Home Interior Design Pune",
-  description:
-    "Award-winning interior design studio. Residential & commercial spaces. Modular kitchens, living rooms, offices. ₹500/sqft design fee. Free consultation.",
-  keywords:
-    "interior designer Mumbai, home interior design Pune, modular kitchen Ahmedabad, office interior design, residential interior decorator, 3D interior design",
-  other: {
-    "geo.region": "IN-MH",
-    "geo.placename": "Mumbai, Maharashtra, India",
-  },
+  title: "Professional Services | India & Australia",
+  description: "Premium professional services delivered with excellence.",
 };
 
 export default function RootLayout({
@@ -30,11 +12,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en-IN"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="en">
+      <head>
+        <link
+          href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }
